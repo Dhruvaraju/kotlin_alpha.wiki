@@ -1,6 +1,6 @@
-# kotlin_alpha
+[Creating a new project](#Creating-a-new-project)
 
-Learning log for Kotlin
+> Learning log for Kotlin
 
 ## Creating a new project
 
